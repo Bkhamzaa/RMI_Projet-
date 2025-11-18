@@ -31,10 +31,3 @@ Récupère le stub de "converter"
 
 Exécute la méthode distante et affiche le résultat
 
-📁 Structure du projet
-/RMI_Projet
-│
-├── CurrencyConverter.java          # Interface distante
-├── CurrencyConverterImpl.java      # Implémentation serveur
-├── ServerApp.java                  # Application serveur
-└── ClientApp.java                  # Application cliente
